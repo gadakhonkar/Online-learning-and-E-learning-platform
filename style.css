@@ -7,28 +7,3 @@
 @media(max-width:850px){.site-header{padding:0 5%}.menu-toggle{display:block}.nav{display:none;position:absolute;top:77px;left:0;right:0;background:#fff;padding:20px 6%;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:18px}.nav.open{display:flex}.nav .nav-cta{text-align:center}.hero{padding:65px 7%;grid-template-columns:1fr}.hero-art{min-height:320px}.section,.page-main{padding-left:7%;padding-right:7%}.feature-grid,.course-grid{grid-template-columns:repeat(2,1fr)}.footer{padding-left:7%;padding-right:7%}}
 @media(max-width:580px){.hero h1{font-size:3rem}.hero-stats{gap:18px}.hero-stats strong{font-size:1rem}.section-heading{align-items:start;flex-direction:column}.feature-grid,.course-grid,.dashboard-grid,.resource-grid{grid-template-columns:1fr}.cta-section{margin:35px 5%;padding:30px;align-items:flex-start;flex-direction:column;gap:22px}.footer{flex-direction:column;align-items:flex-start}.toolbar{flex-direction:column}.search-box{max-width:none;min-height:48px}.toolbar select{min-height:45px}.page-main{padding-top:45px}.quiz-panel{padding:20px}.enrolled-item{flex-direction:column;gap:4px}}
 .lesson-panel{max-width:900px;margin:0 auto}.lesson-heading{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:15px}.lesson-heading h2{font:800 1.45rem Manrope;margin:0}.lesson-list{display:grid;gap:12px;margin:20px 0}.lesson-item{border:1px solid var(--line);border-radius:14px;padding:17px;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:15px}.lesson-number{width:38px;height:38px;border-radius:12px;background:#eeeaff;color:var(--primary);display:grid;place-items:center;font-weight:800}.lesson-item h3{font:700 1rem Manrope;margin:0 0 4px}.lesson-item p{color:var(--muted);font-size:.85rem;margin:0}.lesson-done{border:1px solid var(--line);background:#fff;color:var(--primary);border-radius:10px;padding:9px 12px;font-weight:700;cursor:pointer}.lesson-done.done{background:#e9f8f0;color:#23885e;border-color:#c9eedb}.lesson-item[hidden]{display:none}@media(max-width:580px){.lesson-item{grid-template-columns:auto 1fr}.lesson-done{grid-column:2;justify-self:start}.lesson-heading{align-items:flex-start;flex-direction:column}}
-/* Login screen */
-.login-page{min-height:100vh;background:radial-gradient(circle at 15% 15%,#e9e5ff 0,transparent 32%),linear-gradient(135deg,#f7f7ff,#eef2ff);display:grid;place-items:center;padding:28px}
-.login-wrap{width:min(100%,1000px);min-height:620px;background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;box-shadow:0 24px 70px #35316a18}
-.login-card{padding:clamp(28px,5vw,58px);display:flex;flex-direction:column;justify-content:center}
-.login-brand{margin-bottom:42px;align-self:flex-start}
-.login-card h1{font:800 clamp(2rem,4vw,2.8rem)/1.15 Manrope;margin:5px 0 10px}
-.login-card h1 span,.login-side h2 span{color:var(--primary)}
-.login-subtitle{color:var(--muted);margin:0 0 25px}
-.login-form{display:grid;gap:9px}
-.login-form label{font-size:.86rem;font-weight:700;margin-top:8px}
-.login-form input{width:100%;padding:14px 15px;border:1px solid var(--line);border-radius:11px;font:inherit;outline:none;background:#fcfcff}
-.login-form input:focus{border-color:var(--primary);box-shadow:0 0 0 3px #6c59e91c}
-.login-submit{width:100%;justify-content:center;margin-top:10px}
-.login-error{min-height:18px;color:#c34e58;font-size:.82rem;margin:0}
-.login-note{font-size:.75rem;line-height:1.6;color:var(--muted);margin:18px 0 0}
-.login-side{background:linear-gradient(145deg,#5d4bd4,#897cf4);color:#fff;display:grid;place-items:center;padding:45px}
-.login-side-inner{max-width:360px}
-.login-spark{font-size:2.5rem;color:#e2ddff}
-.login-side h2{font:800 clamp(2.2rem,4vw,3.3rem)/1.12 Manrope;margin:15px 0}
-.login-side h2 span{color:#e0dcff}
-.login-side-inner>p:not(.eyebrow){color:#e9e6ff;line-height:1.7}
-.login-mini-stat{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:35px;padding-top:22px;border-top:1px solid #ffffff44}
-.login-mini-stat strong{font:800 1.25rem Manrope}.login-mini-stat small{font-size:.75rem;color:#e4e0ff;margin-right:12px}
-.logout-btn{border:1px solid var(--line);border-radius:9px;padding:8px 11px}
-@media(max-width:700px){.login-wrap{grid-template-columns:1fr;max-width:500px}.login-side{display:none}.login-card{padding:30px 25px}.login-brand{margin-bottom:32px}}
