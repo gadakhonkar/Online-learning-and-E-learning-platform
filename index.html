@@ -1,65 +1,250 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Sign in to LearnX Smart Learning Platform.">
-<title>Login | LearnX</title><link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | LearnX Smart Learning</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #dbeafe, #ede9fe);
+        }
+
+        .login-wrap {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 25px;
+        }
+
+        .login-card {
+            width: 100%;
+            max-width: 450px;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 12px 40px #00000018;
+        }
+
+        .brand {
+            font-size: 27px;
+            font-weight: bold;
+            color: #4f46e5;
+            text-decoration: none;
+        }
+
+        .brand span {
+            color: #9333ea;
+        }
+
+        .eyebrow {
+            margin-top: 25px;
+            color: #6366f1;
+            font-weight: bold;
+            letter-spacing: 2px;
+            font-size: 12px;
+        }
+
+        h1 {
+            margin: 15px 0;
+            color: #172554;
+            font-size: 30px;
+        }
+
+        h1 span {
+            color: #6366f1;
+        }
+
+        .login-subtitle {
+            color: #64748b;
+            margin-bottom: 25px;
+            line-height: 1.5;
+        }
+
+        .login-form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .login-form label {
+            color: #334155;
+            font-weight: bold;
+            margin-top: 8px;
+        }
+
+        .login-form input {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #cbd5e1;
+            border-radius: 9px;
+            outline: none;
+            font-size: 15px;
+        }
+
+        .login-form input:focus {
+            border-color: #6366f1;
+        }
+
+        .login-submit {
+            width: 100%;
+            padding: 15px;
+            margin-top: 15px;
+            background: linear-gradient(135deg, #4f46e5, #9333ea);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .login-submit:hover {
+            opacity: 0.9;
+        }
+
+        .login-error {
+            color: red;
+            font-size: 13px;
+            margin-top: 5px;
+        }
+
+        .login-note {
+            margin-top: 20px;
+            color: #64748b;
+            font-size: 12px;
+            line-height: 1.6;
+        }
+
+        .login-side {
+            display: none;
+        }
+
+        @media(max-width: 500px) {
+            .login-card {
+                padding: 25px;
+            }
+
+            h1 {
+                font-size: 25px;
+            }
+        }
+    </style>
 </head>
-<body class="login-page">
+
+<body>
+
 <main class="login-wrap">
-<section class="login-card">
-<a class="brand login-brand" href="index.html"><span class="brand-mark">L</span> Learn<span>X</span></a>
-<p class="eyebrow">WELCOME BACK</p>
-<h1>Login to <span>LearnX.</span></h1>
-<p class="login-subtitle">Sign in to continue your learning journey.</p>
-<form id="loginForm" class="login-form">
-<label for="loginName">Full name</label>
-<input id="loginName" name="name" type="text" placeholder="Enter your name" autocomplete="name" required>
-<label for="loginEmail">Email address</label>
-<input id="loginEmail" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
-<label for="loginPassword">Password</label>
-<input id="loginPassword" name="password" type="password" placeholder="Enter password" autocomplete="current-password" minlength="4" required>
-<p id="loginError" class="login-error" role="alert"></p>
-<button class="btn btn-primary login-submit" type="submit">Login <span>→</span></button>
-</form>
-<p class="login-note">Demo login: enter any valid email and a password of at least 4 characters. This front-end project stores a demo sign-in only in this browser.</p>
-</section>
-<div class="login-side"><div class="login-side-inner"><span class="login-spark">✦</span><p class="eyebrow">LEARN SMARTER. GROW FASTER.</p><h2>Your next chapter<br>starts <span>here.</span></h2><p>Explore beginner-friendly courses, practice with quizzes and track your progress in one place.</p><div class="login-mini-stat"><strong>5+</strong><small>Starter courses</small><strong>100%</strong><small>Self-paced learning</small></div></div></div>
+
+    <section class="login-card">
+
+        <a class="brand" href="index.html">
+            Learn<span>X</span>
+        </a>
+
+        <p class="eyebrow">WELCOME BACK</p>
+
+        <h1>Login to <span>LearnX.</span></h1>
+
+        <p class="login-subtitle">
+            Sign in to continue your learning journey.
+        </p>
+
+        <form id="loginForm">
+
+            <label for="loginName">Full Name</label>
+
+            <input
+                type="text"
+                id="loginName"
+                placeholder="Enter your full name"
+                required
+            >
+
+            <label for="loginEmail">Email Address</label>
+
+            <input
+                type="email"
+                id="loginEmail"
+                placeholder="Enter your email"
+                required
+            >
+
+            <label for="loginPassword">Password</label>
+
+            <input
+                type="password"
+                id="loginPassword"
+                placeholder="Enter password"
+                minlength="4"
+                required
+            >
+
+            <p id="loginError" class="login-error"></p>
+
+            <button type="submit" class="login-submit">
+                Login →
+            </button>
+
+        </form>
+
+        <p class="login-note">
+            Demo Login: Enter your name, valid email
+            and password of at least 4 characters.
+        </p>
+
+    </section>
+
 </main>
-<script src="js/script.js"></script>
-  <script>
-document.addEventListener("DOMContentLoaded", function () {
 
-    const loginForm = document.querySelector("form");
+<script>
 
-    if (loginForm) {
-        loginForm.addEventListener("submit", function (event) {
-            event.preventDefault();
+document.getElementById("loginForm").addEventListener("submit", function(event) {
 
-            const email = document.querySelector(
-                'input[type="email"]'
-            );
+    event.preventDefault();
 
-            const password = document.querySelector(
-                'input[type="password"]'
-            );
+    const name = document.getElementById("loginName").value.trim();
 
-            if (!email || !password) {
-                alert("Email and Password fields not found!");
-                return;
-            }
+    const email = document.getElementById("loginEmail").value.trim();
 
-            if (
-                email.value.trim() !== "" &&
-                password.value.trim() !== ""
-            ) {
-                window.location.href = "dashboard.html";
-            } else {
-                alert("Please enter Email and Password");
-            }
-        });
+    const password = document.getElementById("loginPassword").value;
+
+    const error = document.getElementById("loginError");
+
+    error.textContent = "";
+
+    if (name === "" || email === "" || password.length < 4) {
+
+        error.textContent = "Please enter valid login details.";
+
+        return;
+
     }
 
+    const user = {
+        name: name,
+        email: email
+    };
+
+    localStorage.setItem("learnxUser", JSON.stringify(user));
+
+    window.location.href = "./dashboard.html";
+
 });
+
 </script>
-</body></html>
+
+</body>
+</html>
