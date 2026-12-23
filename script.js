@@ -1,6 +1,6 @@
 
 // Simple front-end demo login. Not secure authentication; credentials are not verified by a server.
-const isLoginPage = location.pathname.endsWith('/index.html') || location.pathname.endsWith('/');
+const isLoginPage = location.pathname.endsWith('index.html') || location.pathname.endsWith('/');
 const currentUser = () => { try { return JSON.parse(localStorage.getItem('learnxUser') || 'null'); } catch { return null; } };
 if (!isLoginPage && !currentUser()) location.replace('index.html');
 
