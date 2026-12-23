@@ -27,4 +27,39 @@
 <div class="login-side"><div class="login-side-inner"><span class="login-spark">✦</span><p class="eyebrow">LEARN SMARTER. GROW FASTER.</p><h2>Your next chapter<br>starts <span>here.</span></h2><p>Explore beginner-friendly courses, practice with quizzes and track your progress in one place.</p><div class="login-mini-stat"><strong>5+</strong><small>Starter courses</small><strong>100%</strong><small>Self-paced learning</small></div></div></div>
 </main>
 <script src="js/script.js"></script>
+  <script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const loginForm = document.querySelector("form");
+
+    if (loginForm) {
+        loginForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            const email = document.querySelector(
+                'input[type="email"]'
+            );
+
+            const password = document.querySelector(
+                'input[type="password"]'
+            );
+
+            if (!email || !password) {
+                alert("Email and Password fields not found!");
+                return;
+            }
+
+            if (
+                email.value.trim() !== "" &&
+                password.value.trim() !== ""
+            ) {
+                window.location.href = "dashboard.html";
+            } else {
+                alert("Please enter Email and Password");
+            }
+        });
+    }
+
+});
+</script>
 </body></html>
